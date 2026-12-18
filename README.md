@@ -1,16 +1,10 @@
 # Introduction to Git and GitHub
 
-## Simple Interest Calculator
+## Project Name
+Introduction to Git and GitHub
 
-A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
+## Description
+This repository contains files and exercises demonstrating Git and GitHub concepts, including version control, branching, commits, merging, and collaboration.
 
-```
-Input:
-   p, principal amount
-   t, time period in years
-   r, annual rate of interest
-Output
-   simple interest = p*t*r
-```
-
-_© 2022 XYZ, Inc._
+## Author
+Bhavitha
